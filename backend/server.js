@@ -11,6 +11,11 @@ require("dotenv").config();
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.API_KEY;
 console.log("API:", process.env.API_KEY);
+
+app.get("/", (req, res) => {
+  res.send("API is running 🚀");
+});
+
 app.post("/generate", async (req, res) => {
 
   console.log("Request received:", req.body);
