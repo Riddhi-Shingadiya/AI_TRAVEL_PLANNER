@@ -8,7 +8,7 @@ class AIService {
     String budget,
   ) async {
     final response = await http.post(
-      Uri.parse("https://ai-travel-backend.onrender.com/generate"),
+      Uri.parse("https://ai-travel-planner-pu9j.onrender.com/generate"),
       headers: {"Content-Type": "application/json"},
       body: jsonEncode({"city": city, "days": days, "budget": budget}),
     );

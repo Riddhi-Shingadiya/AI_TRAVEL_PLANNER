@@ -45,5 +45,8 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+
+		<key>CFBundleDisplayName</key>
+        <string>AI Travel Planner</string>
 </dict>
 </plist>
